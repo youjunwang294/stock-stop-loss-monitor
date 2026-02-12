@@ -1,0 +1,23 @@
+ticker,shares,reference_price,asset_class,entry_date,risk_limit_pct,trailing_stop_pct,take_profit_pct,notes
+AAPL,12,188.50,Equity,2025-11-12,20,15,25,Core long-term holding
+MSFT,6,412.10,Equity,2025-10-01,20,12,22,AI exposure
+NVDA,4,720.00,Equity,2025-12-05,25,15,30,High volatility
+TSLA,8,245.75,Equity,2025-09-18,25,18,35,Trade position
+AMZN,5,165.20,Equity,2025-08-30,20,12,20,E-commerce + cloud
+GOOGL,7,151.30,Equity,2025-11-20,20,12,20,Search/AI basket
+META,5,465.00,Equity,2025-12-15,22,14,28,Ads + AI
+AMD,10,151.80,Equity,2025-10-22,25,16,30,Semis
+INTC,20,38.40,Equity,2025-07-10,20,10,18,Value/speculation
+JPM,9,172.15,Equity,2025-09-02,18,10,15,Financials hedge
+XOM,15,101.50,Equity,2025-06-28,18,10,15,Energy hedge
+JNJ,10,157.25,Equity,2025-05-14,15,8,12,Defensive healthcare
+UNH,3,525.00,Equity,2025-10-11,18,10,18,Healthcare
+KO,30,60.10,Equity,2025-04-03,12,6,10,Low volatility
+T,50,17.85,Equity,2025-03-20,15,8,12,Dividend play
+SPY,4,505.00,ETF,2025-11-01,15,8,12,Market beta
+QQQ,3,430.00,ETF,2025-11-01,18,10,15,Nasdaq tilt
+IWM,5,205.00,ETF,2025-11-01,18,10,15,Small caps
+GLD,6,185.00,ETF,2025-10-15,12,6,10,Gold hedge
+TLT,8,95.50,ETF,2025-10-15,12,6,10,Bond hedge
+BTC-USD,0.15,62000.00,Crypto,2025-12-20,30,20,50,High risk
+ETH-USD,1.2,3200.00,Crypto,2025-12-20,30,20,50,High risk
